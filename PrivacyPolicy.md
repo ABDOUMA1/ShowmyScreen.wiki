@@ -1,5 +1,5 @@
 
-This privacy policy applies to the Show my Screen app (hereby referred to as "Application") for mobile devices that was created by ABDOU MA (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".
+This privacy policy applies to the Show my Screen app (hereby referred to as "Application") for mobile devices that was created by ABDOU MA (hereby referred to as "Service Provider") as a Free service. 
 
 
 Information Collection and Use
